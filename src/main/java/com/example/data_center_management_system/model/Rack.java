@@ -21,7 +21,12 @@ public class Rack {
     private int unitCount;
 
     @ManyToOne
-    @JoinColumn(name = "data-center-id")
+    @JoinColumn(name = "data_center_id")
     private DataCenter dataCenter;
+
+    @ManyToOne
+    @JoinColumn(name = "row_rack_id")
+    private RowRack rowRack;
+
 
 }
