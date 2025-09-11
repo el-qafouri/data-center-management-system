@@ -5,6 +5,9 @@ import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
 
+import java.util.ArrayList;
+import java.util.List;
+
 @Entity
 @Data
 @AllArgsConstructor
@@ -21,7 +24,11 @@ public class DataCenter {
     @JoinColumn(name = "location_id")
     private Location location;
 
-    @OneToMany
-    @JoinColumn(name = "row_rack_id")
-    private RowRack rowRack;
+//    @OneToMany
+//    @JoinColumn(name = "row_rack_id")
+//    private RowRack rowRack;
+
+
+    @OneToMany(mappedBy = "dataCenter", cascade = CascadeType.ALL, orphanRemoval = true)
+    private List<RowRack> rowRacks = new ArrayList<>();
 }

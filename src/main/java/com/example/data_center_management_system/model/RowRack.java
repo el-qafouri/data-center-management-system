@@ -18,7 +18,6 @@ public class RowRack {
     private String code;
 
     @ManyToOne
-    @JoinColumn(name = "rack_id")
-    private Rack rack;
-
+    @JoinColumn(name = "data_center_id")
+    private DataCenter dataCenter;
 }

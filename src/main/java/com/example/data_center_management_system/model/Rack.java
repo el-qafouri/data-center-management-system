@@ -26,6 +26,6 @@ public class Rack {
 
     @OneToMany
     @JoinColumn(name = "row_rack_id")
-    private RowRack rowRack;
+    private List<RowRack> rowRack;
 
 }

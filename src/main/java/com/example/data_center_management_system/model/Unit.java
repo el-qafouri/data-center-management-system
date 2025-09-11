@@ -20,4 +20,7 @@ public class Unit {
     @ManyToOne()
     @JoinColumn(name = "rack_id")
     private Rack rack;
+
+    @OneToOne(mappedBy = "unit", cascade = CascadeType.ALL, orphanRemoval = true)
+    private Device device;
 }

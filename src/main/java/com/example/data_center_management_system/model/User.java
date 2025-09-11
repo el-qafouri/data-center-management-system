@@ -19,6 +19,8 @@ public class User {
     private String username;
     private String password;
 
-    private List<Role> roles;
 
+    @ManyToOne
+    @JoinColumn(name = "role_id")
+    private Role role;
 }
