@@ -17,7 +17,8 @@ public class RowRack {
     private Long id;
     private String code;
 
-    @OneToMany(mappedBy = "rowRack", cascade = CascadeType.ALL)
+    @ManyToOne
+    @JoinColumn(name = "rack_id")
     private Rack rack;
 
 }

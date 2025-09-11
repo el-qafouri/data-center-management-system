@@ -24,9 +24,8 @@ public class Rack {
     @JoinColumn(name = "data_center_id")
     private DataCenter dataCenter;
 
-    @ManyToOne
+    @OneToMany
     @JoinColumn(name = "row_rack_id")
     private RowRack rowRack;
-
 
 }

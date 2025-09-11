@@ -24,21 +24,4 @@ public class Location {
     private String city;
     private String neighborhood;
 
-//    @ManyToMany
-//    @JoinColumn(name = "parent_id")
-//    private Location parent;
-
-    @OneToMany(mappedBy = "parent", cascade = CascadeType.ALL)
-    private List<Location> childes = new ArrayList<>();
-
-
-
-    @ManyToMany
-    @JoinTable(
-            name = "location_parent",
-            joinColumns = @JoinColumn(name = "location_id"),
-            inverseJoinColumns = @JoinColumn(name = "parent_id")
-    )
-    private List<Location> parent;
-
 }
